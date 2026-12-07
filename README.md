@@ -2,6 +2,10 @@
 
 # Laravel Rust Typeform
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-typeform?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-typeform/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-typeform/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-typeform/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-typeform?style=flat-square)](LICENSE.md)
+
 [Typeform](https://www.typeform.com/) API client for [Laravel for Rust](https://laravel.com/rust): forms, responses, webhooks, themes, images and workspaces.
 
 Rust port of [jeffersongoncalves/laravel-typeform](https://github.com/jeffersongoncalves/laravel-typeform). The PHP package hands back the raw `Response`; here calls return the decoded JSON and failures are `Err` with Typeform's status and `description`.
