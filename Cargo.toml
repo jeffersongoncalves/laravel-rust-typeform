@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-typeform"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Typeform API client for Laravel for Rust: forms, responses, webhooks, themes, images and workspaces"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-typeform"
+keywords = ["laravel", "typeform", "forms", "surveys", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
