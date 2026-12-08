@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-typeform](https://github.com/jeffersong
 
 ```toml
 [dependencies]
-laravel-rust-typeform = { git = "https://github.com/jeffersongoncalves/laravel-rust-typeform" }
+laravel-rust-typeform = "0.1"
 ```
 
 ```rust
