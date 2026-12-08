@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-typeform"
+name = "jeffersongoncalves-laravel-rust-typeform"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Typeform API client for Laravel for Rust: forms, responses, webho
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-typeform"
 keywords = ["laravel", "typeform", "forms", "surveys", "api-client"]
+
+[lib]
+name = "laravel_rust_typeform"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
